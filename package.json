@@ -1,0 +1,39 @@
+{
+  "name": "@lxgicstudios/deadcode",
+  "version": "1.0.0",
+  "description": "Find unused exports, functions, and dead code in JavaScript/TypeScript projects",
+  "main": "dist/index.js",
+  "bin": {
+    "deadcode": "./dist/cli.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "dead-code",
+    "unused-exports",
+    "code-cleanup",
+    "static-analysis",
+    "typescript",
+    "javascript",
+    "cli",
+    "npx",
+    "developer-tools"
+  ],
+  "author": "LXGIC Studios <lxgicstudios@gmail.com>",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/lxgicstudios/deadcode"
+  },
+  "homepage": "https://github.com/lxgicstudios/deadcode#readme",
+  "engines": {
+    "node": ">=16.0.0"
+  },
+  "files": ["dist"],
+  "devDependencies": {
+    "typescript": "^5.3.0",
+    "@types/node": "^20.0.0"
+  }
+}
